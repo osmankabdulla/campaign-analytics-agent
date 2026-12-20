@@ -1,0 +1,34 @@
+{
+  "campaigns": {
+    "file": "campaigns.csv",
+    "id": "campaign",
+    "spend": "spend",
+    "grain": "campaign"
+  },
+  "leads": {
+    "file": "leads.csv",
+    "id": "lead",
+    "campaign_id": "campaign"
+  },
+  "opportunities": {
+    "file": "opportunities.csv",
+    "id": "deal",
+    "lead_id": "lead",
+    "status": "state",
+    "revenue": "booked"
+  },
+  "status_labels": {
+    "won": [
+      "Won"
+    ],
+    "lost": [
+      "Lost"
+    ],
+    "open": [
+      "Open"
+    ]
+  },
+  "revenue_definition": "Fictional booked USD",
+  "cohort_definition": "All generated demonstration records",
+  "as_of": "2025-06-30"
+}

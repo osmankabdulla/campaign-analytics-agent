@@ -1,0 +1,4 @@
+campaign_id,marginal_return,min_dollars,max_dollars,eligible
+channel_alpha,2.4,100,650,true
+channel_beta,1.6,100,600,true
+channel_gamma,1.2,100,450,true
